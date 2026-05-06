@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "178751344075",
+    "project_id": "studify-903b0",
+    "storage_bucket": "studify-903b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178751344075:android:f962d8236fae0573ab3a4e",
+        "android_client_info": {
+          "package_name": "com.francis.studify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzQIEgd8doq_d7aY2k5xoBUxuY5jcIBzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
